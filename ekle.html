@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deneme Ekle - TYT Analiz</title>
+    <link rel="stylesheet" href="rough-style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">TYT Analiz</a>
+        <div class="nav-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="ekle.html">Deneme Ekle</a>
+            <a href="rapor.html">Geçmiş Raporlar</a>
+        </div>
+        <div class="user-info">
+            Hoş Geldin, Test Kullanıcısı
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Yeni Deneme Sınavı Ekle</h1>
+
+        <div class="form-section">
+            <form class="entry-form">
+                <div class="form-group">
+                    <label for="deneme-adi">Deneme Adı (Örn: Özdebir 3. Deneme)</label>
+                    <input type="text" id="deneme-adi" placeholder="Deneme sınavının adını girin...">
+                </div>
+
+                <h3>Ders Bazlı Sonuçlar</h3>
+                <p>Not: Projenin tam sürümünde burada konu bazlı giriş yapılacaktır.</p>
+
+                <div class="form-group">
+                    <label>Türkçe (40 Soru)</label>
+                    <div class="subject-inputs">
+                        <input type="number" placeholder="Doğru">
+                        <input type="number" placeholder="Yanlış">
+                        <input type="number" placeholder="Boş">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Matematik (40 Soru)</label>
+                    <div class="subject-inputs">
+                        <input type="number" placeholder="Doğru">
+                        <input type="number" placeholder="Yanlış">
+                        <input type="number" placeholder="Boş">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Sosyal Bilimler (20 Soru)</label>
+                    <div class="subject-inputs">
+                        <input type="number" placeholder="Doğru">
+                        <input type="number" placeholder="Yanlış">
+                        <input type="number" placeholder="Boş">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Fen Bilimleri (20 Soru)</label>
+                    <div class="subject-inputs">
+                        <input type="number" placeholder="Doğru">
+                        <input type="number" placeholder="Yanlış">
+                        <input type="number" placeholder="Boş">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Denemeyi Kaydet</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

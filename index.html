@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa - TYT Analiz</title>
+    <link rel="stylesheet" href="rough-style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">TYT Analiz</a>
+        <div class="nav-links">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="ekle.html">Deneme Ekle</a>
+            <a href="rapor.html">Geçmiş Raporlar</a>
+        </div>
+        <div class="user-info">
+            Hoş Geldin, Test Kullanıcısı
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Ana Sayfa (Dashboard)</h1>
+
+        <div class="summary-cards">
+            <div class="card">
+                <h3>Son Deneme (Toplam Net)</h3>
+                <div class="stat">85.25</div>
+            </div>
+            <div class="card">
+                <h3>Matematik Ort. Net</h3>
+                <div class="stat">22.75</div>
+            </div>
+            <div class="card">
+                <h3>Türkçe Ort. Net</h3>
+                <div class="stat">30.00</div>
+            </div>
+            <div class="card">
+                <h3>Hedef</h3>
+                <div class="stat">95.00</div>
+            </div>
+        </div>
+
+        <div class="priority-list">
+            <h2>Öncelikli Konular Listesi</h2>
+            <p>Sınav ağırlığı ve son denemelerdeki başarı oranınıza göre en çok net artışı sağlayacak konular:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Öncelik</th>
+                        <th>Konu</th>
+                        <th>Ders</th>
+                        <th>Sınav Ağırlığı (Soru)</th>
+                        <th>Son Başarı Oranı</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="priority-high">
+                        <td>YÜKSEK</td>
+                        <td>EBOB-EKOK</td>
+                        <td>Matematik</td>
+                        <td>~3 Soru</td>
+                        <td>0% (Son 2 denemede 2/2 Yanlış)</td>
+                    </tr>
+                    <tr class="priority-high">
+                        <td>YÜKSEK</td>
+                        <td>Paragrafta Anlam</td>
+                        <td>Türkçe</td>
+                        <td>~22 Soru</td>
+                        <td>75% (Net artış potansiyeli yüksek)</td>
+                    </tr>
+                    <tr class="priority-medium">
+                        <td>ORTA</td>
+                        <td>Ses Bilgisi</td>
+                        <td>Türkçe</td>
+                        <td>~1 Soru</td>
+                        <td>50% (Son 2 denemede 1/2 Yanlış)</td>
+                    </tr>
+                    <tr class="priority-medium">
+                        <td>ORTA</td>
+                        <td>Madde ve Özellikleri</td>
+                        <td>Fizik</td>
+                        <td>~1 Soru</td>
+                        <td>0% (Son denemede 1/1 Yanlış)</td>
+                    </tr>
+                    <tr class="priority-low">
+                        <td>DÜŞÜK</td>
+                        <td>Temel Kavramlar</td>
+                        <td>Matematik</td>
+                        <td>~2 Soru</td>
+                        <td>100% (Konu tamamlanmış)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
